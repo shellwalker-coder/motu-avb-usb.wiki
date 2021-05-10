@@ -12,7 +12,7 @@ We shall discern the various usage modes within this wiki.
 | USB Proprietary mode | Reportedly working | USB driver provided by <br /> Drumfix at <https://github.com/Drumfix/motu-avb-usb> | [Ultralite AVB thread at linuxmusicians](https://linuxmusicians.com/viewtopic.php?f=6&t=18046&start=510) |
 | USB Audio Class compliant mode (*) | Channel drifting issues | None known yet | [Ultralite AVB thread at linuxmusicians](https://linuxmusicians.com/viewtopic.php?f=6&t=18046&start=510)|
 
-*) The devices are advertised as being USB Audio class compliant. However within the Linux community, there have been various report of issues experienced when using these devices under Linux (mostly so called "channel drifting issues") . The original author of this wiki page (shellwalker) has also experienced those issues.
+*) The devices are advertised as being USB Audio class compliant. However there have been various reports of issues experienced when using these devices under Linux. Refer to https://github.com/shellwalker-coder/motu-avb-usb/wiki/USB-Audio-Class-compliant-mode for more details.
 
 
 
