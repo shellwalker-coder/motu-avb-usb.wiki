@@ -1,5 +1,5 @@
 # Purpose
-The purpose of these wiki pages is to have a central place to document the status and methods of using Ultralite AVB and 828ES audio interfaces from MOTU under Linux. The main discussion for **both** of these devices is found in the "Ultralite AVB" thread over at the linuxmusicians forum (see links below).  
+The purpose of these wiki pages is to have a central place to document the status and methods of using the MOTU audio interfaces "Ultralite AVB" and "828ES" under Linux. The main discussion for **both** of these devices is found in the "Ultralite AVB" thread over at the linuxmusicians forum (see links below).  
 
 Those audio interfaces both support AVB and both also support usage as a USB device.
 We shall discern the various usage modes within this wiki.  
